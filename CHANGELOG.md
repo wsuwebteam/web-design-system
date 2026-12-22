@@ -1,3 +1,14 @@
+## [3.5.1](https://github.com/wsuwebteam/web-design-system/compare/v3.5.0...v3.5.1) (2026-12-22)
+
+
+### Bug Fixes
+
+* add alt text to profile images ([db7becd](https://github.com/wsuwebteam/web-design-system/commit/db7becdfa2ab46b8ac0e37c20e94638f08a66449))
+* add alt text to profile images ([#57](https://github.com/wsuwebteam/web-design-system/issues/57)) ([676f9b2](https://github.com/wsuwebteam/web-design-system/commit/676f9b2ce6a97bd8e9ed91879815276fda71b7b0))
+* remove redundant link on profile image ([4055985](https://github.com/wsuwebteam/web-design-system/commit/4055985993f1a909117a28edaf0ba765e2400718))
+* remove redundant link on profile image ([#58](https://github.com/wsuwebteam/web-design-system/issues/58)) ([3c521ba](https://github.com/wsuwebteam/web-design-system/commit/3c521bab8b03e2b12df4fd79654458be6d1129c7))
+* restore empty alt text ([d68b9d4](https://github.com/wsuwebteam/web-design-system/commit/d68b9d494df78277455445b290d9cc210422c818))
+
 # [3.5.0](https://github.com/wsuwebteam/web-design-system/compare/v3.4.2...v3.5.0) (2026-08-07)
 
 
