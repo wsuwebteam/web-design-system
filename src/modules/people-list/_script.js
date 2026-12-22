@@ -134,7 +134,7 @@ const PeopleList = function (el) {
                           person.photo_srcset
                             ? `sizes="(min-width: 768px) 33.3vw, 100vw"`
                             : ""
-                        } loading="lazy" alt=${person.name ? `"${person.name}."` : ""}>${linkProfile ? `</a>` : ""}`
+                        } loading="lazy" alt="">`
                     : ""
                 }
             </div>`
