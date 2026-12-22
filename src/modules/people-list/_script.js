@@ -85,8 +85,6 @@ const PeopleList = function (el) {
   let searchInput;
 
   function getPersonHTML(person) {
-    // console.log(person);
-
     let linkProfile =
       (profileLink && person.bio) || (showProfile && person.bio) ? true : false;
 
@@ -124,7 +122,7 @@ const PeopleList = function (el) {
                 ${
                   person.photo
                     ? `
-                    ${linkProfile ? `<a href="${profileUrl}">` : ""}<img src="${
+                    <img src="${
                         person.photo
                       }"
                         ${
@@ -136,7 +134,7 @@ const PeopleList = function (el) {
                           person.photo_srcset
                             ? `sizes="(min-width: 768px) 33.3vw, 100vw"`
                             : ""
-                        } loading="lazy" alt="">${linkProfile ? `</a>` : ""}`
+                        } loading="lazy" alt="">`
                     : ""
                 }
             </div>`
@@ -149,7 +147,7 @@ const PeopleList = function (el) {
                 ? `<${el.dataset.headingtag} class="wsu-card__person-name">${person.name}</${el.dataset.headingtag}>`
                 : ""
             }
-            
+
             ${
               displayFields.includes("title") && Array.isArray(person.title)
                 ? person.title
@@ -184,7 +182,7 @@ const PeopleList = function (el) {
                 </div>`
                 : ""
             }
-            
+
             ${
               displayFields.includes("email") && person.email
                 ? `
@@ -350,13 +348,13 @@ const PeopleList = function (el) {
                               <label class="wsu-people-list__fitler-label">
                                   <input class="wsu-people-list__fitler-checkbox" type="checkbox" name="${filter}[]" value="${
                           o.slug
-                        }" 
+                        }"
                                   ${
                                     appliedFilters.includes(o.slug)
                                       ? "checked"
                                       : ""
                                   } />
-                                  ${o.name}                    
+                                  ${o.name}
                               </label>
                           </li>`;
                       })
@@ -387,7 +385,7 @@ const PeopleList = function (el) {
       const defaultValue = urlParams.has("search")
         ? urlParams.get("search")
         : "";
-      content += `        
+      content += `
         <div class="wsu-people-list__search-filter">
             <input class="wsu-people-list__search-input" type="text" placeholder="${el.dataset.searchFilterLabel}" value="${defaultValue}"/>
         </div>`;
@@ -490,8 +488,8 @@ const PeopleList = function (el) {
     selectedFilterInputs.forEach((input) => {
       content += `
         <li class="wsu-people-list__selected-filters-list-item">
-          <button class="wsu-people-list__selected-filter-toggle" type="button" 
-            data-filter-list="${input.name.replace("[]", "")}" 
+          <button class="wsu-people-list__selected-filter-toggle" type="button"
+            data-filter-list="${input.name.replace("[]", "")}"
             data-value="${input.value}">
             ${input.nextSibling.textContent.trim()}
           </button>
